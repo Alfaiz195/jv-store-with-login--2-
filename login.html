@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My account | JV Jewellers</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <link href="basket.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="top">
+    <a href="index.html">JV Jewellers</a>
+    <a href="index.html#shop">Continue shopping</a>
+    <a href="basket.html">Basket</a>
+  </nav>
+  <main style="max-width:440px">
+    <section id="bag">
+      <h2 id="title">Log in</h2>
+      <form id="login" style="grid-template-columns:minmax(0,1fr);gap:12px">
+        <input id="uname" placeholder="Your name" aria-label="Your name" autocomplete="name" hidden>
+        <input id="email" type="email" required placeholder="Email address" aria-label="Email address" autocomplete="email">
+        <input id="pass" type="password" required minlength="6" placeholder="Password" aria-label="Password">
+        <button class="add" id="go">Log in</button>
+        <button type="button" id="forgot">Forgot password?</button>
+        <button type="button" id="switch">Create a new account</button>
+      </form>
+      <div id="me" hidden>
+        <p id="who"></p>
+        <button id="out">Log out</button>
+      </div>
+      <p id="msg" role="status" style="margin-top:12px"></p>
+    </section>
+  </main>
+  <style>[hidden] { display: none !important; }</style>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="auth.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>

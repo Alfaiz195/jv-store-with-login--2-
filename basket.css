@@ -1,0 +1,12 @@
+/* ===== Basket ===== */
+#bag .row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; padding: 14px 0; border-bottom: 1px solid var(--line); }
+#bag .row img, #bag .dot { width: 56px; height: 56px; object-fit: cover; }
+#bag .name { flex: 1; min-width: 150px; }
+#bag .total { margin-top: 18px; }
+#order { margin-top: 24px; }
+#order[hidden], #ocopy[hidden] { display: none; }
+#order h3, #order .wide, #order button, #ocopy { grid-column: 1 / -1; margin-bottom: 0; }
+.top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 18px 20px; border-bottom: 1px solid var(--line); }
+.top a { font-weight: 700; text-decoration: none; }
+nav.top a { color: var(--ink); }
+.top a, .top span { color: var(--ink); }

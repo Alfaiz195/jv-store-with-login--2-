@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JV Jewellers</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <link href="basket.css" rel="stylesheet">
+  <link href="product.css" rel="stylesheet">
+</head>
+<body>
+  <nav class="top">
+    <a href="index.html">JV Jewellers</a>
+    <a href="index.html#shop">All products</a>
+    <a id="account" href="login.html">Log in</a>
+    <a href="basket.html">Basket (<span id="count">0</span>)</a>
+  </nav>
+  <main id="product">
+    <div class="thumbs" id="thumbs"></div>
+    <div class="photo">
+      <div id="big"></div>
+      <button id="prev" aria-label="Previous photo">‹</button>
+      <button id="next" aria-label="Next photo">›</button>
+    </div>
+    <div>
+      <h1 id="name"></h1>
+      <p class="price" id="price"></p>
+      <p id="desc"></p>
+      <label id="sizebox">Ring size <input id="size" placeholder="Type your size"></label>
+      <button class="add" id="buy">Add to basket</button>
+      <p id="added" role="status"></p>
+      <details open>
+        <summary>Details</summary>
+        <ul id="list"></ul>
+      </details>
+    </div>
+  </main>
+  <script src="products.js"></script>
+  <script src="basket.js"></script>
+  <script src="product.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>

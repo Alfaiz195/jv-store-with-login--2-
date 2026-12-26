@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JV Jewellers | Victorian-style gemstone jewellery from Jaipur</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <link href="product.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ===== TOP BANNER ===== -->
+  <header class="hero" id="home">
+    <nav id="bar">
+      <a class="logo" href="#home">JV<small>JEWELLERS</small></a>
+      <div class="menu">
+        <a href="#home">Home</a>
+        <a href="#story">Story</a>
+        <a href="#shop">Collection</a>
+        <a href="#stories">Portfolio</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="acts"><a id="account" href="login.html">Log in</a><a class="bagbtn" href="basket.html">Basket (<span id="count">0</span>)</a></div>
+    </nav>
+    <div class="intro">
+      <h1>Jewels with an <em>old soul</em></h1>
+      <p>Victorian-style gemstone and diamond jewellery from Jaipur.</p>
+      <a class="btn gold" href="#shop">Shop the collection</a>
+      <a class="btn" href="#story">About us</a>
+    </div>
+  </header>
+
+  <!-- ===== STORY ===== -->
+  <section class="story" id="story">
+    <div class="frame" role="img" aria-label="Our jewellery"></div>
+    <div>
+      <div class="rule"></div>
+      <h2>A little history in <em>every design</em></h2>
+      <p>JV Jewellers is the jewellery name of JaipurVictorianMart. We bring you rings, earrings and bracelets inspired by Victorian style.</p>
+      <p>Coloured gemstones and pave diamonds give each design its own character, for gifts and for days you want to remember.</p>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS ===== -->
+  <main id="shop">
+    <div class="head">
+      <h2>Latest <em>Collection</em></h2>
+      <button onclick="cat='All';range=0;draw()">View all</button>
+    </div>
+    <div class="filters" id="cats"></div>
+    <div class="filters" id="prices"></div>
+    <div id="grid"></div>
+    
+  </main>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="stories" id="stories">
+    <h2>Visual <em>Stories</em></h2>
+    <hr>
+    <div class="shots">
+      <div role="img" aria-label="Jewellery photo 1" style="background-image:url(gallery1.jpg)"></div>
+      <div role="img" aria-label="Jewellery photo 2" style="background-image:url(gallery2.jpg)"></div>
+      <div role="img" aria-label="Jewellery photo 3" style="background-image:url(gallery3.jpg)"></div>
+      <div role="img" aria-label="Jewellery photo 4" style="background-image:url(gallery4.jpg)"></div>
+      <div role="img" aria-label="Jewellery photo 5" style="background-image:url(gallery5.jpg)"></div>
+      <div role="img" aria-label="Jewellery photo 6" style="background-image:url(gallery6.jpg)"></div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services" id="services">
+    <div>
+      <h2>Our <em>Services</em></h2>
+      <p>Help with choosing the right piece, before and after you decide.</p>
+      <a class="btn gold" href="#shop">Get started</a>
+    </div>
+    <div class="cards">
+      <div><span aria-hidden="true">✂</span>
+        <h3>Custom enquiries</h3>
+        <p>Ask us about changing a stone colour or size.</p>
+      </div>
+      <div><span aria-hidden="true">✦</span>
+        <h3>Gift help</h3>
+        <p>Tell us the occasion and budget, and we will suggest pieces.</p>
+      </div>
+      <div><span aria-hidden="true">◯</span>
+        <h3>Size guidance</h3>
+        <p>Get help choosing a ring size or bracelet length.</p>
+      </div>
+      <div><span aria-hidden="true">◆</span>
+        <h3>Stone details</h3>
+        <p>Ask about the stones, metal and weight before you buy.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <h2>Begin Your <em>Journey</em></h2>
+      <div class="cols">
+        <div>
+          <div class="place"><strong>JV Jewellers</strong><span>Jaipur</span>
+          </div>
+          <p id="info"></p>
+        </div>
+        <form onsubmit="send(event)">
+          <input id="fn" required placeholder="Your name" aria-label="Your name">
+          <input id="fe" type="email" required placeholder="Email address" aria-label="Email address">
+          <input id="fp" type="tel" placeholder="Phone number" aria-label="Phone number">
+          <select id="fs" aria-label="Interested in">
+            <option>Rings</option>
+            <option>Earrings</option>
+            <option>Bracelets</option>
+            <option>Other</option>
+          </select>
+          <textarea id="fm" required rows="6" placeholder="Tell us what you are looking for" aria-label="Message"></textarea>
+          <button class="add">Send message</button>
+          <p id="note" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MAP ===== -->
+  <div class="map"><iframe id="map" title="Shop location map" loading="lazy" src="https://maps.google.com/maps?q=Jaipur&output=embed"></iframe></div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site">
+    <div class="fcols">
+      <div>
+        <div class="logo">JV JEWELLERS</div>
+        <p>Victorian-style gemstone and diamond jewellery from Jaipur, by JaipurVictorianMart.</p>
+        <p id="social"></p>
+      </div>
+      <div>
+        <h3>Navigate</h3>
+        <a href="#story">Story</a>
+        <a href="#shop">Collection</a>
+        <a href="#stories">Gallery</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div>
+        <h3>Get in touch</h3>
+        <p id="fmail"></p>
+        <p id="fphone"></p>
+        <p id="faddr">Jaipur, Rajasthan, India</p>
+      </div>
+    </div>
+    <p class="copy">© <span id="yr"></span> JV Jewellers. All rights reserved.</p>
+  </footer>
+  <script src="products.js"></script>
+  <script src="basket.js"></script>
+  <script src="script.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="auth.js"></script>
+</body>
+
+</html>
